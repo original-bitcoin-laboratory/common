@@ -106,5 +106,5 @@ coin.
 *Reproduce:* `python scripts/reproduce.py` from the `genesis/` root, after the
 [Genesis setup](https://github.com/original-bitcoin-laboratory/genesis/blob/main/README.md#reproduce-the-executable-reconstruction).
 *Authority:* the two hash‑verified
-archives + whitepaper ([`AUTHORITY.md`](AUTHORITY.md)). *License:* MIT © 2026 parthod0x
+archives + whitepaper ([`AUTHORITY.md`](AUTHORITY.md)). *License:* MIT © 2026–2027 parthod0x
 for the lab tooling (named copyright holder in `LICENSE`); the historical Bitcoin sources keep Satoshi's 2009 MIT notice.

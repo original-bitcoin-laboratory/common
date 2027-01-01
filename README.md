@@ -142,7 +142,7 @@ authenticate; use the code to execute; measure everyone else neutrally, from the
 ## Licensing
 
 Original Bitcoin source retains Satoshi Nakamoto's 2009 MIT notices, and historical artifacts retain
-their original notices and licences. New laboratory material is MIT © 2026 parthod0x (named copyright holder in `LICENSE`).
+their original notices and licences. New laboratory material is MIT © 2026–2027 parthod0x (named copyright holder in `LICENSE`).
 
 ---
 
